@@ -1,0 +1,46 @@
+# Godot generated
+.godot/
+android/
+*.import.bak
+
+# Build outputs / binaries (kept on Muhammad's Mac, not in this repo)
+*.apk
+*.aab
+*.pck
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.ogg
+*.wav
+*.mp3
+*.ogv
+*.webm
+*.mp4
+*.ttf
+*.otf
+*.woff
+*.woff2
+icon.png
+
+# Screenshots / backups
+ch4-shots/
+unlock-shots/
+*.bak
+*.bak-*
+*~
+
+# Secrets / signing — never commit
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+keystore*
+*secret*
+*credential*
+.env
+.env.*
+export_credentials.cfg
+google-services.json
